@@ -1,0 +1,311 @@
+*{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        /* border: 1px solid black; */
+}
+.container{
+        max-width: 1180px;
+        margin-inline: auto;
+        padding: 13px 0px;
+}
+:root{
+        ---blue--:#2294ed;
+}
+@font-face {
+        font-family: one;
+        src: url(/Font/free-fa-solid-900.woff2);
+}
+@font-face {
+        font-family: two;
+        src: url(/Font/pxiByp8kv8JHgFVrLCz7Z1xlFQ.woff2);
+}
+@font-face {
+        font-family: three;
+        src: url(/Font/pxiEyp8kv8JHgFVrJJfecg.woff2);
+}
+.top-section{
+        text-align: center;
+        background-color: #e74694;
+        color: aliceblue;
+        background-image: url(/images/asset\ 32.png);
+        padding: 10px 0px;
+        background-size: 300px;
+        font-family: three;
+}
+.top-main{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+}
+.logo img{
+        width: 200px;
+        height: 50px;
+}
+.list-main ul{
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        font-size: 20px;
+        list-style: none;
+        align-items: center;
+}
+.Design-main{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+}
+.right-Design img{
+        width: 500px;
+        height: 440px;
+}
+.left-Design h1{
+        font-size: 50px;
+        font-family: two;
+        padding-bottom: 10px;
+}
+.left-Design p{
+        font-size: 25px;
+}
+.left-Design{
+        flex-basis: 50%;
+}
+.btn3 button{
+        padding: 15px 30px;
+        color: aliceblue;
+        background-color: var(---blue--);
+        border-radius: 10px;
+        border: none;
+}
+.btn1{
+        padding: 12px 20px;
+        border-radius: 10px;
+        border: 2px solid black;
+
+}
+.btn2{
+        padding: 15px 20px;
+background-color: #2294ed;
+color: aliceblue;
+border-radius: 10px;
+}
+.btn3{
+        padding-top: 20px;
+}
+.best  {
+        text-align: center;
+        padding-top: 30px;
+}
+.social-link{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+        padding-top: 20px;
+}
+.link img{
+        width: 120px;
+        height: 50px;
+}
+.search h1{
+        text-align: center;
+        font-family: two;
+        padding-top: 30px;
+}
+.btn4 button{
+        padding: 12px 30px;
+        border: 2px solid black;
+        border-radius: 10px;
+        background: none;
+        font-size: 17px;
+        font-family: two;
+}
+.btn4{
+        text-align: center;
+        padding-top: 20px;
+}
+.card{
+        text-align: center;
+        display: flex;
+        gap: 10px;
+        flex-direction: column;
+}
+.btn5 button{
+        padding: 12px 30px;
+        border: 2px solid black;
+        border-radius: 10px;
+        background: none;
+        font-size: 17px;
+        font-family: two;
+}
+.card h1{
+        font-family: three;
+}
+.card p{
+        font-size: 20px;
+}
+.cards{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        gap: 20px;
+        padding-top: 30px;
+}
+.Professional{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        padding-top: 30px;
+}
+.left-Professional img{
+        width: 550px;
+        height: 520px;
+}
+.right-Professional{
+        flex-basis: 50%;
+}
+.right-Professional p{
+        font-size: 20px;
+        font-family: three;
+}
+.right-Professional h1{
+        font-family: two;
+}
+.plateform{
+        text-align: center;
+}
+.plateform h1{
+        font-size: 35px;
+        font-family: three;
+        padding-bottom: 20px;
+}
+.btn7 button{
+        padding: 12px 26px;
+        border: 2px solid black;
+        background: none;
+        border-radius: 10px;
+        font-size: 17px;
+}
+.image{
+        background-image: linear-gradient(0deg, rgba(12, 12, 12, 0.5), rgba(23, 22, 23, 0.3)), url("/images/asset 37.jpeg");
+        background-size: cover;
+        height: 280px;
+        width: 250px;   
+}
+.image{
+        background-image: linear-gradient(0deg, rgba(12, 12, 12, 0.5), rgba(23, 22, 23, 0.3)), url("/images/asset 37.jpeg");
+        background-size: cover;
+        height: 280px;
+        width: 250px;   
+}
+.image1{
+        background-image: linear-gradient(0deg, rgba(12, 12, 12, 0.5), rgba(23, 22, 23, 0.3)), url("/images/asset 38.jpeg");
+        background-size: cover;
+        height: 280px;
+        width: 250px;   
+}
+.image2{
+        background-image: linear-gradient(0deg, rgba(12, 12, 12, 0.5), rgba(23, 22, 23, 0.3)), url("/images/asset 39.jpeg");
+        background-size: cover;
+        height: 280px;
+        width: 250px;   
+}
+.image3{
+        background-image: linear-gradient(0deg, rgba(12, 12, 12, 0.5), rgba(23, 22, 23, 0.3)), url("/images/asset 38.jpeg");
+        background-size: cover;
+        height: 280px;
+        width: 250px;   
+}
+.images{
+        display: flex;
+        justify-content: center;
+        gap: 25px;
+}
+.btn7{
+        padding-bottom: 30px;
+}
+.text{
+        font-size: 30px;
+        color: aliceblue;
+        font-weight: bold;
+}
+.ok{
+        display: flex;  
+        align-items: flex-end;
+        padding: 20px;
+}
+.start{
+        text-align: center;
+        background-color: #183b54;
+        color: aliceblue;
+        padding-top: 60px;
+}
+.start h1{
+        font-family: two;
+        padding: 50px 0px;
+}
+.start p{
+        font-size: 20px;
+}
+.btn8{
+padding-top: 30px;
+padding-bottom: 50px;
+}
+.btn8 button{
+        padding: 12px 20px;
+        border-radius: 10px;
+        background-color: var(---blue--);
+        color: aliceblue;
+        border: none;
+        font-size: 17px;
+}
+.footer-logo img {
+        width: 200px;
+        height: 50px;
+}
+.footer{
+        display: flex;
+        justify-content: space-around;
+        padding: 60px 0px;
+        background-color: azure;
+}
+.products ul{
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        font-size: 17px;
+        font-family: three;
+}
+.last-footer{
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        align-items: center;
+        background-color:#b9cde4;
+        padding: 15px 0px;
+        
+}
+.last-footer img{
+        width: 20px;
+        border-radius: 50%;
+}
+.background-image{
+        background-image: url(/images/asset\ 34.svg);
+         background-repeat: no-repeat;
+         background-position: center;
+        background-size: 64% 100%;
+        margin-bottom: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
